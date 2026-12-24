@@ -1,0 +1,61 @@
+/* PDF, сайт и телефон. Корпуса, просмотрщик и рука — с сайта Méridien Reporting (hero/hero.css), внутри отчёт о звонке. */
+.m-desk .hr-ipad,.m-ph .hr-ipad{left:80px;top:430px;width:470px}
+.m-desk .hr-handw,.m-ph .hr-handw{left:890px;top:392px}
+.hr-dc{position:absolute;left:0;right:0;top:calc(100% + var(--hr-dcg));margin:0;text-align:center;white-space:nowrap;pointer-events:none;font-family:var(--font-ev);font-style:italic;font-size:var(--hr-dcf);line-height:1.3;color:var(--hr-capc);visibility:hidden;--hr-dcf:calc(17px / var(--hr-dcs,1));--hr-dcg:calc(12px / var(--hr-dcs,1))}
+.m-ph .hr-dc{--hr-dcf:calc(15px / var(--hr-dcs,1));--hr-dcg:calc(8px / var(--hr-dcs,1))}
+.m-desk .hr-dc{--hr-dcf:calc(max(17px, 15px / var(--hr-k,1)) / var(--hr-dcs,1));--hr-dcg:calc(max(12px, 10.6px / var(--hr-k,1)) / var(--hr-dcs,1))}
+.hr-ipad>.hr-dc{right:auto;width:280px;top:calc(428.5px + var(--hr-dcg))}
+.hr-handw>.hr-dc{left:246px;right:auto;width:200px;top:calc(466.5px + var(--hr-dcg))}
+.hr-ipad{position:absolute;margin:0}
+.hr-ipad-in{padding:12px;border-radius:var(--r-dev);background:#0B0B0C;box-shadow:0 0 0 2px var(--ink-4) inset}
+.hi-box{position:relative;overflow:hidden;border-radius:16px;aspect-ratio:900 / 640;background:#36373A}
+.hi-scr{position:absolute;left:0;top:0;width:900px;height:640px;transform:scale(.49556);transform-origin:0 0;font-family:var(--font);color:#EDEDED;text-align:left}
+.hi-tabs{position:absolute;left:0;right:0;top:0;height:38px;display:flex;align-items:flex-end;gap:2px;padding:0 10px;background:#121314;font-size:15px;white-space:nowrap}
+.hi-tabs>span{height:32px;padding:0 16px;display:flex;align-items:center;gap:8px;border-radius:10px 10px 0 0;color:#969797}
+.hi-tabs .hi-tab{background:#28292B;color:#EDEDED;font-weight:500}
+.hi-tabs .hi-x{color:#77787A;font-weight:400}
+.hi-tb0{position:absolute;left:0;right:0;top:38px;height:46px;display:flex;align-items:center;gap:14px;padding:0 12px;background:#28292B;border-bottom:1px solid #000;font-size:16px;white-space:nowrap}
+.hi-sep{width:1px;height:22px;background:#3E4043}
+.hi-ic{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:10px;color:#C8C8C8}
+.hi-ic svg{width:20px;height:20px}
+.hi-nav,.hi-zm,.hi-rt{display:flex;align-items:center;gap:4px}
+.hi-nav{margin-left:0}
+.hi-pn{margin-left:8px;height:30px;padding:0 10px;border-radius:10px;background:#36373A;line-height:30px;color:#969797;font-feature-settings:"tnum" 1}
+.hi-pn b{font-weight:500;color:#EDEDED}
+.hi-zv{height:30px;padding:0 10px;border-radius:10px;background:#36373A;line-height:30px;font-feature-settings:"tnum" 1}
+.hi-rt{margin-left:0}
+.hi-rail{position:absolute;left:0;top:84px;bottom:0;width:84px;padding:14px 0;display:flex;flex-direction:column;align-items:center;gap:12px;background:#28292B}
+.hi-th{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:#77787A}
+.hi-th i{display:flex;flex-direction:column;gap:4px;width:46px;height:65px;padding:7px 6px;border-radius:2px;background:#EDEDED;box-sizing:border-box}
+.hi-th b{display:block;height:3px;border-radius:1px;background:#B6B6B6}
+.hi-th b:first-child{width:80%;height:5px;background:#3E4043}
+.hi-th .hi-thc{height:18px;background:#C8C8C8}
+.hi-th:nth-child(3) .hi-thc,.hi-th:nth-child(5) .hi-thc{background:#FF4400}
+.hi-th.on i{outline:2px solid #EDEDED;outline-offset:2px}
+.hi-th.on{color:#EDEDED}
+.hi-cv{position:absolute;left:84px;right:0;top:84px;bottom:0;display:flex;align-items:center;justify-content:center}
+.hi-sp{flex:none;display:flex;gap:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);transform:scale(.95)}
+.hi-pg{position:relative;width:388px;height:548px;padding:24px 26px 20px;display:flex;flex-direction:column;background:#FFF;color:#000;font-size:7px;line-height:9.5px;font-family:var(--font-ev);font-feature-settings:"onum" 1}
+.hr-handw{position:absolute;width:583px;height:583px;pointer-events:none}
+.hr-hand{position:absolute;left:0;top:0;width:941px;height:941px;transform:scale(.62);transform-origin:0 0}
+.hr-hand>img{position:absolute;left:0;top:0;width:941px;height:941px;display:block;max-width:none;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 10%,#000 72%,transparent 100%),linear-gradient(to top,transparent 0,#000 24%),linear-gradient(to top,transparent 0,#000 13%),linear-gradient(to right,#000 36%,transparent 52%);-webkit-mask-composite:source-in,source-over,source-in;mask-image:linear-gradient(to right,transparent 0,#000 10%,#000 72%,transparent 100%),linear-gradient(to top,transparent 0,#000 24%),linear-gradient(to top,transparent 0,#000 13%),linear-gradient(to right,#000 36%,transparent 52%);mask-composite:intersect,add,intersect}
+.hp-scr{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0;overflow:hidden;background:#000}
+.hr-hand .hp-scr{border-radius:58px}
+.m-ph .hr-hand{-webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 94%);mask-image:linear-gradient(to bottom,#000 80%,transparent 94%)}
+/* отчёт о звонке: страницы PDF и телефон */
+@font-face{font-family:"Plex Arabic";src:url(plex-arabic-regular.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"Plex Arabic";src:url(plex-arabic-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+.hr{--hr-capc:var(--ink-2);--r-dev:28px}.hr-ipad,.hr-handw{direction:ltr;visibility:hidden}.hr-dc{direction:ltr}
+.hr-web{position:absolute;inset:0;overflow:hidden;background:#000;visibility:hidden}.hr-web iframe{background:transparent}
+:is(.tr-pg,.tr-m) :is(p,h5,h6,table){position:static;margin:0;font-family:inherit}:is(.tr-pg,.tr-m) header{position:relative;display:flex;flex-direction:column;justify-content:space-between;background:#0A0A0A;color:#fff;overflow:hidden}:is(.tr-pg,.tr-m) header>:not(img){position:relative}
+:is(.tr-pg,.tr-m) header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask:linear-gradient(90deg,transparent 30%,#000);mask:linear-gradient(90deg,transparent 30%,#000)}.tr-m header img{-webkit-mask:linear-gradient(-90deg,transparent 30%,#000);mask:linear-gradient(-90deg,transparent 30%,#000)}
+:is(.tr-pg,.tr-m) table{width:100%;border-collapse:collapse}:is(.tr-pg,.tr-m) :is(td,th){text-align:center;font-weight:600;border-top:1px solid #E3E3E1}:is(.tr-pg,.tr-m) th{border:0}:is(.tr-pg,.tr-m) :is(td,th):first-child{text-align:start}:is(.tr-pg,.tr-m) td:first-child{font-weight:400}:is(.tr-pg,.tr-m) :is(td,th):last-child{font-weight:400;color:#77787A}
+.tr-q b,.tr-a b{display:block;font-weight:600}.tr-q{font-weight:600}.tr-q b,.tr-a b{font-weight:400;color:#77787A}
+.hi-pg.tr-pg{padding:0 28px 24px;font:400 12.5px/18px var(--font);letter-spacing:0;font-feature-settings:normal;color:#0A0A0A}.tr-pg header{height:172px;margin:0 -28px;padding:22px 28px 20px;flex:none}.tr-pg header b{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.03em}.tr-pg h5{font-size:29px;line-height:34px;font-weight:600;letter-spacing:-.02em}.tr-pg header p{margin-top:4px;color:#C9CACB}
+.tr-pg h6{margin:24px 0 8px;font-size:18px;line-height:23px;font-weight:600;letter-spacing:-.01em}.tr-pg table{margin-top:20px;font-size:12.5px}.tr-pg :is(td,th){height:31px;padding:0}.tr-pg th:first-child{font-size:15px}.tr-p2{padding-top:10px!important}.tr-pg .tr-q{margin-top:12px}.tr-pg .tr-a{margin-top:8px}
+.hi-th i{overflow:hidden}.hi-th .tr-tc{flex:none;width:auto!important;height:22px!important;margin:-7px -6px 2px;border-radius:0;background:#0A0A0A!important}.hi-th b:first-child:not(.tr-tc){width:80%}
+.tr-m{position:absolute;inset:0 0 auto;background:#fff;color:#0A0A0A;font:400 19px/29px "Plex Arabic",var(--font);text-align:right;will-change:transform}.tr-m header{height:236px;padding:52px 26px 24px}.tr-m header b{font-size:24px;line-height:30px;font-weight:600}.tr-m h5{font-size:34px;line-height:46px;font-weight:600}.tr-m header p{font-size:18px;color:#C9CACB}
+.tr-mb{padding:22px 26px 40px}.tr-m :is(td,th){height:50px;padding:0;white-space:nowrap}.tr-m th:first-child{font-size:23px}.tr-m h6{margin:28px 0 8px;font-size:23px;line-height:32px;font-weight:600}.tr-m .tr-q{margin-top:16px}.tr-m .tr-a{margin-top:12px}.tr-m b{font-size:17px}
+/* на телефоне устройства сложены стопкой */
+.m-ph .hr-ipad{left:0;top:0;width:470px;transform-origin:0 0}.m-ph .hr-handw{left:0;top:0;transform-origin:0 0}
+.m-ph .hr-dc{--hr-dcf:calc(17px / var(--hr-dcs,1));--hr-dcg:calc(8px / var(--hr-dcs,1))}
+.m-ph .hr-ipad>.hr-dc{left:100%;top:6%;width:auto;margin-left:calc(12px / var(--hr-dcs,1))}.m-ph .hr-lap>.hr-dc{text-align:left;padding-left:4px}.m-ph .hr-handw>.hr-dc{top:calc(79% + 6px / var(--hr-dcs,1));left:200px}
