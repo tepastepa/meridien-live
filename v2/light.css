@@ -32,3 +32,8 @@ html.th-light.th-light #hd.hd::before{background:#1C1D1F;-webkit-backdrop-filter
 .th-light #hd :is(.mn-panel,.mn-list a,.mn-t,.mn-t::after){color:var(--ink)}.th-light #hd .mn-t::after{color:var(--ink)}.th-light #hd .mn-n{color:var(--ink-2)}
 /* светлый подвал */
 .th-light #foot{background:none}.th-light .fb-soc a{background:rgba(0,0,0,.06)}.th-light .fb-soc a:hover{background:rgba(0,0,0,.12)}
+
+/* «Powered by lansy» и ™ — из файла логотипа владельца; размеры в долях кегля надписи, едет вместе с ней (logo.js) */
+#hd .hd-pw{position:absolute;left:50%;top:0;font-size:var(--lgf,96px);width:2.382em;height:1.245em;color:var(--ink);pointer-events:none;transform-origin:0 0;transition:color .35s}
+.lgc-7 #hd.hd .logo{top:-8px}
+@media(max-width:899px){#hd .hd-name{font-size:29px}#hd .hd-pw{font-size:29px;top:50%;transform:translate(-1.119em,calc(-.5175em - 1px))}.lgc-7 #hd.hd .logo{position:relative;top:-3px}}
