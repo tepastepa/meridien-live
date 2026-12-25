@@ -74,7 +74,7 @@
     gsap.fromTo(a, {height: on ? 0 : a.offsetHeight, opacity: on ? 0 : 1, paddingBottom: on ? 0 : 24}, {height: on ? 'auto' : 0, opacity: on ? 1 : 0, paddingBottom: on ? 24 : 0, duration: .56, ease: out, onComplete: () => { gsap.set(a, {clearProps: 'all'}); done() }})
   } })
 
-  /* ── запрос демо: предпросмотр, ничего не отправляет ── */
+  /* ── запрос демо: открывает готовое письмо на info@mrdn.world, отправляет его сам человек ── */
   $$('.fc-form').forEach(form => {
     const err = $('.cf-err', form), {name, email} = form.elements
     const check = () => [name, email].filter(el => {
@@ -90,6 +90,7 @@
         err.hidden = false; $('span', err).textContent = bad[0] === name ? 'Enter your name.' : 'Enter a work email, such as name@company.com.'
         return bad[0].focus()
       }
+      location.href = 'mailto:info@mrdn.world?subject=' + encodeURIComponent('Demo request: Méridien Live') + '&body=' + encodeURIComponent(`Name: ${name.value.trim()}\r\nWork email: ${email.value.trim()}`)
       err.hidden = true; ok.style.minHeight = body.offsetHeight + 'px'; body.hidden = true; body.style.display = 'none'; ok.hidden = false; ok.tabIndex = -1; ok.focus({preventScroll: true})
       still || gsap.from(ok, {opacity: 0, y: 12, duration: .6, ease: out})
       orbit(.1)
